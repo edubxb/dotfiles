@@ -14,8 +14,8 @@
     "input.newline": "return"
   },
   "session": {
-    "sidebar": "auto",
-    "scrollbar": true,
+    "sidebar": "hide",
+    "scrollbar": false,
     "thinking": "hide",
     "grouping": "auto",
     "image_preview": false,
@@ -27,8 +27,8 @@
   "tabs": {
     "mode": "on",
     "scope": "global",
-    "layout": "horizontal",
-    "indicators": "status"
+    "layout": "vertical",
+    "indicators": "numbers"
   },
   "plugins": [
     "@slkiser/opencode-quota",
