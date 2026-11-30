@@ -10,6 +10,7 @@ package_manager = "pnpm"
 [tools]
 "aqua:lusingander/serie" = "latest"
 "github:1jehuang/mermaid-rs-renderer" = "latest"
+"github:Dicklesworthstone/destructive_command_guard" = { version = "latest", postinstall = '"$MISE_TOOL_INSTALL_PATH/dcg" install --opencode --force' }
 "github:EdJoPaTo/mqttui" = "latest"
 "github:Gentleman-Programming/engram" = { version = "latest", postinstall = '''"$MISE_TOOL_INSTALL_PATH/engram" setup opencode && f="${XDG_CONFIG_HOME:-$HOME/.config}/opencode/opencode.jsonc" && { [ ! -f "$f" ] || sed -i -E "s|\"[^\"]*/mise/installs/github-gentleman-programming-engram/[^\"]*/engram\"|\"engram\"|" "$f"; }''' }
 "github:Skardyy/mcat" = "latest"
