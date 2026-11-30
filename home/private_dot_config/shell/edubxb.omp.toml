@@ -150,16 +150,11 @@ streaming = 100
   tips = ['kube', 'kubectl', 'kubenctx', 'argocd']
 
 [[tooltips]]
-  template = '    {{ .Output }}'
+  template = '   <i>{{ .Name }}</i>'
   foreground = '#ee8671'
-  type = 'command'
+  type = 'argocd'
   style = 'plain'
   tips = ['argocd']
-
-  [tooltips.properties]
-    shell = 'sh'
-    interpret = false
-    command = 'argocd context | sed -nr "/\*/ s/^\*.* ([^ ]+) .*/\1/p"'
 
 [[tooltips]]
   template = '{{ if and .Env.AWS_PROFILE (not .Env.AWS_ACCESS_KEY_ID) }}󰅟  <i>{{ .Env.AWS_PROFILE }}{{ with .Env.POSH_AWS_SSO_LEFT }} ({{ . }}){{ end }}{{ if .Region }} :: {{ .Region }}{{ end }}</i>{{ end }}'
