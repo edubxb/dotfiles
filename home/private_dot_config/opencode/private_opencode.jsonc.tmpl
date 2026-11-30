@@ -14,6 +14,13 @@
         "type": "remote",
         "url": "https://mcp.atlassian.com/v2/mcp",
       },
+      "grafana": {
+        "type": "local",
+        "command": ["fnox", "exec", "--", "mcp-grafana", "-t", "stdio", "-disable-write"],
+        "environment": {
+          "GRAFANA_URL": {{ env "GRAFANA_URL" | quote }}
+        }
+      },
 {{- end }}
       "engram": {
         "command": [
