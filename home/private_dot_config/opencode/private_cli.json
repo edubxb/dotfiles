@@ -11,7 +11,8 @@
   },
   "keybinds": {
     "input.submit": "ctrl+return",
-    "input.newline": "return"
+    "input.newline": "return",
+    "command.palette.show": "none"
   },
   "session": {
     "sidebar": "hide",
