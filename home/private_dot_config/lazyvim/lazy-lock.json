@@ -66,6 +66,7 @@
   "persistence.nvim": { "branch": "main", "commit": "b20b2a7887bd39c1a356980b45e03250f3dce49c" },
   "plenary.nvim": { "branch": "master", "commit": "74b06c6c75e4eeb3108ec01852001636d85a932b" },
   "refactoring.nvim": { "branch": "master", "commit": "179db16c5e8a7fff09065cf5780ba68798125fea" },
+  "remark.nvim": { "branch": "main", "commit": "dec3ff3913f28c8821da651858241403ec0a34b9" },
   "render-markdown.nvim": { "branch": "main", "commit": "d0eec75532054052517b493f70d9e804fb40a35c" },
   "sidekick.nvim": { "branch": "main", "commit": "eceeccc458b7ffc5fb90da431cfd8d7fa49e56e1" },
   "snacks.nvim": { "branch": "main", "commit": "e620d0144be6c3fba16026e94a98d4a56d56f1d1" },
