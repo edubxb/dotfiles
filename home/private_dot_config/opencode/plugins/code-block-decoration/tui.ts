@@ -1,8 +1,8 @@
 // Draws a rounded border, a language label and a line-number gutter around
 // fenced code blocks so they stand out in the transcript (the TUI draws them
 // with syntax colors only, no fill or frame).
-// Copy (<leader>k) and paste-to-shell (<leader>o) rules live in last-code-block,
-// not here: framing a language does not make it copyable or runnable.
+// Copy (<leader>k) and paste-to-shell (<leader>o) rules live in copy-code-block
+// and kitty-sessions, not here: framing a language does not make it copyable or runnable.
 import { BoxRenderable, LineNumberRenderable, TextRenderable, fg, t } from "@opentui/core"
 import { Plugin } from "@opencode/plugin/tui"
 
@@ -121,11 +121,12 @@ export default Plugin.define({
       // background may let the border line show through. In numbered blocks
       // the first cell sits above the "│" separator, so it is a "┬" in the
       // border color that joins the separator to the top border, then a "─"
-      // so a line separates the "┬" from the label.
+      // so a line separates the "┬" from the label. Other blocks use a plain
+      // "─" there.
       // Rebuilt only when the word or the theme changes (streaming).
       const word = (token.lang ?? "").trim().split(/\s+/)[0].toLowerCase()
       if (entry.label !== word || entry.labelBorder !== border || entry.labelDim !== dim) {
-        const lead = entry.numbers ? "┬─" : "\u00a0"
+        const lead = entry.numbers ? "┬─" : "─"
         entry.title.content = word ? t`${fg(border)(lead)}${fg(dim)(`\u00a0${word}\u00a0`)}` : ""
         entry.label = word
         entry.labelBorder = border
@@ -136,7 +137,7 @@ export default Plugin.define({
         entry.numbers.fg = dim
         // Vertical separator after the numbers, as an "after" sign on every
         // line. The gutter draws signs only on the first row of each line, so
-        // wrapped rows and the padding rows show no separator.
+        // wrapped rows show no separator.
         // Rebuilt only when the line count or the theme changes (streaming).
         const lines = (token.text ?? "").split("\n").length
         const color = context.theme.border.base
