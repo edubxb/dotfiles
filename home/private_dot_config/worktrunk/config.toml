@@ -1,6 +1,9 @@
 worktree-path = "{{ repo_path }}/.worktrees/{{ branch | sanitize }}"
 skip-commit-generation-prompt = true
 
+[list]
+full = true
+
 [post-start]
 copy = "wt step copy-ignored --require-include"
 
