@@ -1,7 +1,7 @@
 [tools]
 "github:ankitpokhrel/jira-cli" = "latest"
-"github:bjarneo/ku" = "latest"
 "github:grafana/mcp-grafana" = "latest"
+"github:janosmiko/lfk" = "latest"
 "pipx:tftui" = "latest"
 argocd = "latest"
 awscli = { version = "latest", symlink_bins = "true" }
