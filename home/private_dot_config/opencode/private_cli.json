@@ -15,7 +15,7 @@
     "command.palette.show": "none"
   },
   "session": {
-    "sidebar": "hide",
+    "sidebar": "auto",
     "scrollbar": false,
     "thinking": "hide",
     "grouping": "auto",
